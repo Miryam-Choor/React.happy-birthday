@@ -1,6 +1,6 @@
 import { I18nProvider } from "./context/I18nContext";
 import  ChooseLanguage  from "./components/ChooseLanguage";
-import  BirthDate  from "./components/BirthDate";
+import { BirthDate } from "./components/BirthDate";
 import  GreetingsList  from "./components/GreetingsList";
 import './App.css'
 

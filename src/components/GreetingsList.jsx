@@ -1,4 +1,4 @@
-import GreetingCard from "./GreetingCard";
+import { GreetingCard } from "./GreetingCard";
 
 function GreetingsList({ greetings }) {
   return (
