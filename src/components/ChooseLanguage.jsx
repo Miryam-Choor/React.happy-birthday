@@ -6,7 +6,7 @@ const LANGUAGE_OPTIONS = [
   { value: "french", label: "Français" },
 ];
 
-export function ChooseLanguage() {
+function ChooseLanguage() {
   const { setLanguage } = useI18nContext();
 
   const handleChange = (event) => {
@@ -26,3 +26,5 @@ export function ChooseLanguage() {
     </div>
   );
 }
+
+export default ChooseLanguage;

@@ -1,12 +1,7 @@
-import { createContext, useState } from "react";
+import { useState } from "react";
+import { I18nContext } from "./I18nContextData";
 
 const SUPPORTED_LANGUAGES = ["hebrew", "english", "french"];
-
-export const I18nContext = createContext({
-  language: "hebrew",
-  setLanguage: () => {},
-  languages: SUPPORTED_LANGUAGES,
-});
 
 export function I18nProvider({ children }) {
   const [language, setLanguage] = useState("hebrew");

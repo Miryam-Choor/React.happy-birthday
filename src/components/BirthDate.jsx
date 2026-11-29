@@ -1,4 +1,4 @@
-export function BirthDate({ birthDate }) {
+function BirthDate({ birthDate }) {
   const currentYear = new Date().getFullYear();
   const birthYear = birthDate.getFullYear();
   const age = currentYear - birthYear;
@@ -10,3 +10,5 @@ export function BirthDate({ birthDate }) {
     </p>
   );
 }
+
+export default BirthDate;
